@@ -1,0 +1,5 @@
+.banner {
+    background: linear-gradient(#00c8ff(44, 62, 80, 0.9), #00c8ff(2, 79, 156, 0.9)), url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+}
