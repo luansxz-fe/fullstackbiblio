@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIBLIOTEC - Favoritos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/favoritos.css">
+     <link rel="stylesheet" href="css/fim.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="./public/Group 106.svg" alt="">
+            </div>
+            <nav class="nav">
+                <a href="catalogos.html" class="nav-btn">Catálogo</a>
+                <a href="reservas.html" class="nav-btn">Reservas</a>
+                <a href="favoritos.html" class="nav-btn active">Favoritos</a>
+                <button class="login-btn" onclick="sair()">Sair</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="banner">
+            <div class="banner-content">
+                <h2>Meus Favoritos</h2>
+                <p>Livros que você ama</p>
+            </div>
+        </section>
+
+        <section class="content">
+            <div class="livros-grid" id="favoritos-container"></div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h3>Links Úteis</h3>
+                <ul class="footer-links">
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#ajuda">Ajuda</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-center">
+                <h1 class="bibliotec-title">BIBLIOTEC</h1>
+                <p>Sua biblioteca digital</p>
+            </div>
+
+            <div class="footer-right">
+                <h3>Contato</h3>
+                <ul class="footer-links">
+                    <li>📧 luan@bibliotec.com</li>
+                    <li>📞 (11) 9999-9999</li>
+                    <li>📍 São Paulo, SP</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 BIBLIOTEC. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
